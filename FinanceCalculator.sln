@@ -5,6 +5,8 @@ VisualStudioVersion = 17.9.34728.123
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceCalculator", "FinanceCalculator\FinanceCalculator.csproj", "{30E037E3-5814-458B-A0E9-6BE27B8543C7}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceCalculatorTests", "FinanceCalculatorTests\FinanceCalculatorTests.csproj", "{120FAF97-E9F7-4198-99F5-04E213A49F64}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{30E037E3-5814-458B-A0E9-6BE27B8543C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{30E037E3-5814-458B-A0E9-6BE27B8543C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{30E037E3-5814-458B-A0E9-6BE27B8543C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{120FAF97-E9F7-4198-99F5-04E213A49F64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{120FAF97-E9F7-4198-99F5-04E213A49F64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{120FAF97-E9F7-4198-99F5-04E213A49F64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{120FAF97-E9F7-4198-99F5-04E213A49F64}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

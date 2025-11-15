@@ -94,7 +94,6 @@
                     return;
                 }
 
-                // Расчет аннуитетного платежа
                 double monthlyRate = interestRate / 12 / 100;
                 double monthlyPayment = loanAmount * monthlyRate * Math.Pow(1 + monthlyRate, loanTerm)
                                       / (Math.Pow(1 + monthlyRate, loanTerm) - 1);
